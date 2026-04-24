@@ -1,0 +1,15 @@
+export const theme = {
+  KTIconsBg: '#F2F2F7',
+  errorRed: '#FF3B30',
+  darkIcons: '#8E8E93',
+  gray07: '#8E8E93',
+  black02: '#000000',
+  bg: '#F2F2F7',
+  blue01: '#D6EAF8',
+  green03: '#E8F5E9',
+  black: '#000000',
+  orange04: '#FFE0B2',
+  gray01: '#F9F9F9',
+  gray: '#8E8E93',
+  primaryGreen: '#44B02A',
+}

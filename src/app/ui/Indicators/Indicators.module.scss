@@ -1,0 +1,22 @@
+.root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d1d1d6;
+}
+
+.active {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #44b02a;
+  transform: scale(1.1);
+}

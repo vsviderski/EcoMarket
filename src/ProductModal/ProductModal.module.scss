@@ -1,0 +1,67 @@
+.scroll {
+  position: relative;
+  padding: 20px;
+  padding-bottom: 120px;
+  overflow-y: auto;
+  max-height: 100vh;
+  box-sizing: border-box;
+}
+
+.scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.container {
+  margin-top: 16px;
+}
+
+.wrapTitle {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.containerTags {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.wrapTag {
+  height: 24px;
+  border-radius: 8px;
+  padding-left: 10px;
+  padding-right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.photoSection {
+  position: relative;
+  width: 100%;
+}
+
+.wrapBtn {
+  position: absolute;
+  z-index: 2;
+  left: 12px;
+  top: 12px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+
+  & > * {
+    pointer-events: auto;
+  }
+}

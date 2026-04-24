@@ -1,0 +1,57 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 8px;
+  border: 1px solid #e5e5ea;
+  border-radius: 12px;
+  background: #f9f9f9;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.cardWithPhoto {
+  padding: 0;
+  background: #fff;
+  height: 100%;
+  align-items: stretch;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 148px;
+  flex: none;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.title {
+  display: block;
+  padding: 6px 8px 8px;
+  width: 100%;
+  box-sizing: border-box;
+  flex: 1 1 auto;
+  min-height: 0;
+  align-self: stretch;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* line-clamp на вложенном span: flex + -webkit-box на одном узле ломают троеточие в Chromium */
+.titleClamp {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #000;
+  overflow-wrap: break-word;
+}

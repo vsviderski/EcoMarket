@@ -1,0 +1,24 @@
+.container {
+  margin-top: 24px;
+}
+
+.flashList {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 0;
+  scrollbar-width: none;
+  box-sizing: border-box;
+}
+
+.flashList::-webkit-scrollbar {
+  display: none;
+}
+
+.product {
+  width: 140px;
+  height: 200px;
+  margin-right: 6px;
+  flex-shrink: 0;
+}
