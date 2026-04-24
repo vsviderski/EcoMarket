@@ -15,8 +15,10 @@ export const App: FC = () => {
     })
   }, [])
 
+  const basename = import.meta.env.BASE_URL.replace(/\/$/, '')
+
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename || undefined}>
       <Routes>
         <Route path="/product/:id" element={<ProductModal />} />
         <Route path="*" element={<Navigate to="/product/demo-1" replace />} />
